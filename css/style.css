@@ -1,0 +1,63 @@
+.bg-image {
+  height: 90vh;
+
+
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url("/images/Mongol steppe.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.hero {
+    position: relative;
+}
+.hero-content {
+    padding-top: 35vh;
+    color: white;
+}
+.content-hero {
+    font-size: larger;
+}
+.row {
+    height: 90vh;
+    margin: 0px;
+    padding: 0px;
+    background-color: black;
+}
+.card {
+    border: 2px orangered solid !important;
+    text-align: center;
+}
+.card-img-top {
+  height: 220px;      /* choose your height */
+  object-fit: cover; /* crop, don’t stretch */
+}
+.card-body {
+    background-color: black;
+    border: 1px orangered solid !important;
+    border-radius: 2px;
+    color: white;
+}
+.card-footer {
+    background-color: black;
+    color: white;
+}
+.btn-learnmore {
+    border-radius: 5px;
+    background-color: orangered !important;
+    color: white !important;
+}
+.card-text {
+  margin-bottom: 0.5rem;
+}
+.carousel-slide {
+    height: 100vh;
+    margin: 0%;
+    padding: 0%;
+    background-color: black;
+}
